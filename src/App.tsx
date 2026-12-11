@@ -451,6 +451,17 @@ export default function App({
             判定は文字列の近さ（Levenshtein 距離）による暫定ルールで、意味を理解した判定ではありません。
           </p>
           <p>記録はこのブラウザの localStorage にのみ保存されます。</p>
+          <p>
+            <a
+              className="underline decoration-rule underline-offset-2 hover:text-ink"
+              href="https://tonbiattack.github.io/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="他のアプリを見る（新しいタブで開きます）"
+            >
+              他のアプリを見る<span aria-hidden="true"> ↗</span>
+            </a>
+          </p>
         </footer>
       </div>
     </div>
